@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jyothirmai-panchumarthy.dev/sitemap.xml
